@@ -1,4 +1,6 @@
 ```
+START
+
 PRINT "Give me the cost C"
 READ C
 
